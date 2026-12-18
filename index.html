@@ -1,0 +1,498 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>E-Book Plagiarisme</title>
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<script src="https://cdn.jsdelivr.net/npm/page-flip@2.0.7/dist/js/page-flip.browser.js"></script>
+
+<style>
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    background: linear-gradient(135deg, #101b2b, #344b68);
+    font-family: Georgia, serif;
+}
+
+header {
+    color: white;
+    padding: 20px;
+    text-align: center;
+    font-family: Arial, sans-serif;
+}
+
+.reader {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 15px;
+}
+
+#book {
+    width: 100%;
+    max-width: 520px;
+}
+
+.page {
+    background: #fffdf8;
+    color: #202b3c;
+    padding: 40px;
+    border: 1px solid #e8dfd1;
+    overflow: hidden;
+}
+
+.page-content {
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+}
+
+h1, h2, h3 {
+    color: #17263c;
+}
+
+h1 {
+    font-size: 55px;
+    font-weight: bold;
+}
+
+h2 {
+    font-size: 30px;
+    margin: 15px 0;
+}
+
+h3 {
+    font-size: 19px;
+    margin-top: 15px;
+}
+
+p, li {
+    font-size: 15px;
+    line-height: 1.7;
+}
+
+.eyebrow {
+    color: #b66a42;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.page-no {
+    margin-top: auto;
+    text-align: right;
+    color: #999;
+    font-size: 12px;
+}
+
+.cover {
+    background: linear-gradient(145deg, #17263c, #294765);
+    color: white;
+    justify-content: space-between;
+}
+
+.cover h1 {
+    color: white;
+    margin-top: 30px;
+}
+
+.cover p {
+    color: #e7d9ce;
+    font-size: 18px;
+}
+
+.cover .eyebrow {
+    color: #efb18c;
+}
+
+.callout {
+    background: #f5eee5;
+    border-left: 4px solid #b66a42;
+    padding: 12px;
+    margin: 12px 0;
+    font-size: 14px;
+}
+
+.controls {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+    margin-top: 20px;
+    color: white;
+    font-family: Arial, sans-serif;
+}
+
+.controls button {
+    border-radius: 30px;
+    padding: 8px 18px;
+}
+
+#page-status {
+    min-width: 90px;
+    text-align: center;
+}
+
+@media(max-width: 520px) {
+    .page {
+        padding: 25px;
+    }
+
+    p, li {
+        font-size: 14px;
+    }
+
+    h1 {
+        font-size: 42px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h3 class="text-white">E-BOOK EDUKASI</h3>
+    <small>Literasi Akademik</small>
+</header>
+
+<div class="reader">
+
+<div id="book">
+
+<!-- SAMPUL -->
+<div class="page cover">
+    <div class="page-content">
+        <div>
+            <div class="eyebrow">PANDUAN LITERASI AKADEMIK</div>
+
+            <h1>PLAGIARISME</h1>
+
+            <p>
+                Memahami pengertian, mengenali bentuknya,
+                dan membangun kebiasaan berkarya secara jujur.
+            </p>
+        </div>
+
+        <div>
+            <p class="mt-5">
+                E-BOOK EDUKASI
+                <br>
+                Panduan Singkat
+            </p>
+        </div>
+    </div>
+</div>
+
+<!-- HALAMAN 1 -->
+<div class="page">
+    <div class="page-content">
+
+        <div class="eyebrow">01 - MEMAHAMI KONSEP</div>
+
+        <h2>Apa Itu Plagiarisme?</h2>
+
+        <p>
+            Plagiarisme adalah tindakan menggunakan ide,
+            tulisan, data, gambar, atau karya orang lain
+            tanpa memberikan pengakuan atau sumber yang
+            semestinya, sehingga karya tersebut seolah-olah
+            merupakan hasil sendiri.
+        </p>
+
+        <p>
+            Plagiarisme dapat terjadi dalam tugas sekolah,
+            makalah, artikel, laporan, penelitian, hingga
+            konten digital.
+        </p>
+
+        <div class="callout">
+            <b>Inti penting:</b>
+            Menggunakan sumber orang lain bukanlah hal yang
+            salah. Masalah muncul ketika sumber tersebut
+            digunakan tanpa pengakuan yang tepat.
+        </div>
+
+        <h3>Mengapa Kejujuran Penting?</h3>
+
+        <p>
+            Pengakuan terhadap sumber menunjukkan sikap
+            menghargai pemikiran orang lain. Pembaca juga
+            dapat menelusuri asal informasi yang digunakan.
+        </p>
+
+        <div class="page-no">1</div>
+    </div>
+</div>
+
+<!-- HALAMAN 2 -->
+<div class="page">
+    <div class="page-content">
+
+        <div class="eyebrow">02 - JENIS PLAGIARISME</div>
+
+        <h2>Jenis-Jenis Plagiarisme</h2>
+
+        <h3>1. Plagiarisme Langsung</h3>
+        <p>
+            Menyalin kalimat atau paragraf dari sumber lain
+            tanpa tanda kutip dan tanpa mencantumkan sumber.
+        </p>
+
+        <h3>2. Plagiarisme Parafrasa</h3>
+        <p>
+            Mengganti beberapa kata atau mengubah susunan
+            kalimat dari tulisan orang lain tanpa menyebutkan
+            sumber gagasannya.
+        </p>
+
+        <h3>3. Plagiarisme Mosaik</h3>
+        <p>
+            Menggabungkan potongan kalimat dari beberapa
+            sumber menjadi satu tulisan tanpa atribusi
+            yang memadai.
+        </p>
+
+        <h3>4. Plagiarisme Tidak Sengaja</h3>
+        <p>
+            Terjadi karena kurang memahami aturan kutipan,
+            lupa mencatat sumber, atau keliru menuliskan
+            referensi.
+        </p>
+
+        <div class="callout">
+            Mengutip, merangkum, dan memparafrasakan tetap
+            memerlukan pencantuman sumber.
+        </div>
+
+        <div class="page-no">2</div>
+    </div>
+</div>
+
+<!-- HALAMAN 3 -->
+<div class="page">
+    <div class="page-content">
+
+        <div class="eyebrow">03 - PENYEBAB DAN AKIBAT</div>
+
+        <h2>Penyebab dan Dampak</h2>
+
+        <h3>Penyebab Plagiarisme</h3>
+
+        <ul>
+            <li>Kurangnya pemahaman tentang kutipan.</li>
+            <li>Terburu-buru menyelesaikan tugas.</li>
+            <li>Terlalu bergantung pada tulisan orang lain.</li>
+            <li>Kurang percaya diri menyampaikan gagasan sendiri.</li>
+            <li>Tidak mencatat sumber bacaan.</li>
+        </ul>
+
+        <h3>Dampak Plagiarisme</h3>
+
+        <ul>
+            <li>Kepercayaan pembaca dapat menurun.</li>
+            <li>Proses belajar menjadi kurang bermakna.</li>
+            <li>Kredibilitas karya dapat diragukan.</li>
+            <li>Menimbulkan konsekuensi akademik.</li>
+        </ul>
+
+        <div class="callout">
+            Mengerjakan tugas dengan jujur membantu
+            membangun kemampuan berpikir kritis,
+            tanggung jawab, dan kepercayaan diri.
+        </div>
+
+        <div class="page-no">3</div>
+    </div>
+</div>
+
+<!-- HALAMAN 4 -->
+<div class="page">
+    <div class="page-content">
+
+        <div class="eyebrow">04 - LANGKAH PENCEGAHAN</div>
+
+        <h2>Cara Menghindari Plagiarisme</h2>
+
+        <h3>1. Pahami Sumber Bacaan</h3>
+        <p>
+            Baca materi sampai memahami isinya.
+            Jangan hanya menyalin bagian yang dianggap sesuai.
+        </p>
+
+        <h3>2. Gunakan Kalimat Sendiri</h3>
+        <p>
+            Jelaskan kembali gagasan menggunakan
+            pemahaman dan susunan kalimat sendiri.
+        </p>
+
+        <h3>3. Gunakan Kutipan dengan Benar</h3>
+        <p>
+            Jika menggunakan kalimat yang sama persis,
+            tandai sebagai kutipan dan cantumkan sumber.
+        </p>
+
+        <h3>4. Catat Referensi</h3>
+        <p>
+            Simpan nama penulis, judul, tahun, dan
+            alamat sumber sejak awal penulisan.
+        </p>
+
+        <h3>5. Periksa Kembali Tulisan</h3>
+        <p>
+            Pastikan seluruh kutipan dan daftar pustaka
+            sudah sesuai dengan aturan yang digunakan.
+        </p>
+
+        <div class="callout">
+            Parafrasa bukan sekadar mengganti sinonim.
+            Pahami gagasan sumber dan tetap cantumkan
+            referensinya.
+        </div>
+
+        <div class="page-no">4</div>
+    </div>
+</div>
+
+<!-- HALAMAN 5 -->
+<div class="page">
+    <div class="page-content">
+
+        <div class="eyebrow">05 - PENUTUP</div>
+
+        <h2>Kesimpulan</h2>
+
+        <p>
+            Plagiarisme merupakan tindakan menggunakan
+            karya atau gagasan orang lain tanpa memberikan
+            pengakuan yang layak.
+        </p>
+
+        <p>
+            Perilaku ini dapat muncul karena kurangnya
+            pemahaman, kebiasaan menunda pekerjaan,
+            atau ketidaktelitian dalam mencatat sumber.
+        </p>
+
+        <p>
+            Menghindarinya dapat dimulai dari kebiasaan
+            sederhana, seperti memahami materi, menulis
+            dengan kata-kata sendiri, menggunakan kutipan
+            secara tepat, dan mencantumkan referensi.
+        </p>
+
+        <div class="callout">
+            <b>Pesan utama:</b>
+            Lebih baik menghasilkan tulisan sederhana
+            dari pemikiran sendiri daripada mengambil
+            karya orang lain.
+        </div>
+
+        <h3>Referensi</h3>
+
+        <ul>
+            <li>
+                Purdue Online Writing Lab.
+                <a href="https://owl.purdue.edu/" target="_blank">
+                    Panduan Penulisan dan Sitasi
+                </a>
+            </li>
+
+            <li>
+                University of Oxford.
+                <a href="https://www.ox.ac.uk/students/academic/guidance/skills/plagiarism" target="_blank">
+                    Plagiarism: Guidance for Students
+                </a>
+            </li>
+
+            <li>
+                Permendiknas Nomor 17 Tahun 2010 tentang
+                Pencegahan dan Penanggulangan Plagiat
+                di Perguruan Tinggi.
+            </li>
+        </ul>
+
+        <div class="page-no">5</div>
+    </div>
+</div>
+
+</div>
+
+<!-- TOMBOL NAVIGASI -->
+<div class="controls">
+
+    <button id="prev" class="btn btn-outline-light">
+        ← Sebelumnya
+    </button>
+
+    <span id="page-status">Sampul</span>
+
+    <button id="next" class="btn btn-light">
+        Berikutnya →
+    </button>
+
+</div>
+
+</div>
+
+<script>
+const bookElement = document.getElementById("book");
+
+const pageFlip = new St.PageFlip(bookElement, {
+    width: 520,
+    height: 690,
+    size: "stretch",
+    minWidth: 290,
+    maxWidth: 520,
+    minHeight: 390,
+    maxHeight: 690,
+    showCover: true,
+    mobileScrollSupport: false,
+    drawShadow: true,
+    flippingTime: 650,
+    usePortrait: true,
+    autoSize: true
+});
+
+pageFlip.loadFromHTML(
+    document.querySelectorAll("#book .page")
+);
+
+const status = document.getElementById("page-status");
+const prev = document.getElementById("prev");
+const next = document.getElementById("next");
+
+function updatePage() {
+    const index = pageFlip.getCurrentPageIndex();
+
+    status.textContent =
+        index === 0 ? "Sampul" : index + " / 5";
+
+    prev.disabled = index === 0;
+    next.disabled = index === 5;
+}
+
+prev.addEventListener("click", () => {
+    pageFlip.flipPrev();
+});
+
+next.addEventListener("click", () => {
+    pageFlip.flipNext();
+});
+
+pageFlip.on("flip", updatePage);
+
+updatePage();
+</script>
+
+</body>
+  </html>
+  
